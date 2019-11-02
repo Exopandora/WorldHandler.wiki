@@ -102,10 +102,7 @@ player                  | Username of the player that will be automatically set 
 	"text": "", #Optional
 	"type": "", #See table below for available types
 	"dimensions": {
-		"x": 0,
-		"y": 0,
-		"width": 114,
-		"height": 20
+		#See dimensions
 	},
 	"action": {
 		#See action
@@ -138,10 +135,7 @@ slider      | Simple slider                                 | set, js           
 ```
 "type": "", #See table below for available types
 "dimensions": {
-	"x": 0,
-	"y": 0,
-	"width": 114,
-	"height": 20
+	#See dimensions
 },
 "attributes": {
 	"id": "",
@@ -168,6 +162,17 @@ page_list    | Creates column of buttons with `length` options to choose from an
 	"y": 0,
 	"color": 2039583 #Color of the text (red << 16 + green << 8 + blue)
 }
+```
+
+## Dimensions ##
+
+```
+"dimensions": {
+	"x": 0, #x position of the widget. The system will add the default top left position inside the gui on top of it
+	"y": 0, #y position of the widget. The system will add the default top left position inside the gui on top of it
+	"width": 114, #Width of the widget. Typically a columns is 114 "pixels" wide
+	"height": 20 #Height of the widget. All widgets should be 20 "pixels" high
+},
 ```
 
 ## Action ##
