@@ -1,5 +1,3 @@
-# Usercontent Reference # 
-
 The World Handler provides the ability to be extended with custom tabs configured with json files.
 
 # Setup #
