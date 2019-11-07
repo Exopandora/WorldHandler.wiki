@@ -20,7 +20,6 @@ ActionHelper.displayGui();
 Function                  | Description
 ------------------------- | ----------------------------------------------------------------------------
 void backToGame()         | Closes the GUI
-void back(String id)      | Tries to open the back content of content with id `id`
 void open(String id)      | Tries to open the content with id `id`
 void timeDawn()           | Sets the time to dawn
 void timeNoon()           | Sets the time to noon
