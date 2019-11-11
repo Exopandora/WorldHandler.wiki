@@ -26,6 +26,7 @@ An example GUI can be found [here](https://github.com/Exopandora/WorldHandler/tr
 			"category": "", #The category where the tab should be clickable in (See reference/category-ids)
 			"category_index": 0, #The index of the tab (left: 0, right: last tab index)
 			"active_content": "" #The id of the active content (See reference/content-ids)
+			"back_content": "" #The id of the back content (Optional) (See reference/content-ids)
 		},
 		"buttons": [
 			#See buttons
