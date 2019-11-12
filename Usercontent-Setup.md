@@ -31,8 +31,8 @@ An example GUI can be found [here](https://github.com/Exopandora/WorldHandler/tr
 		"buttons": [
 			#See buttons
 		],
-		"elements": [
-			#See elements
+		"menus": [
+			#See menus
 		],
 		"texts": [
 			#See texts

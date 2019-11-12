@@ -4,7 +4,7 @@ Example: `api.addChatMessage("Hello World")`
 
 Function                                                         | Description
 ---------------------------------------------------------------- | -------------------------------------------------------------------
-String getValue(String id)                                       | returns the value stored by a button or element with id `id`
+String getValue(String id)                                       | returns the value stored by a button or menu with id `id`
 String getCommandArgument(int command, int index)                | returns the argument at index `index` of command `command`
 void setCommandArgument(int command, int index, String object)   | sets the argument at index `index` of command `command` to `object`
 void addChatMessage(Object object)                               | prints the object to the ingame chat

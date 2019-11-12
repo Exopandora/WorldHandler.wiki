@@ -13,7 +13,7 @@
 	* [Action](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Action)
 	* [Dimensions](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Dimensions)
 	* [Widget States](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Widget-States)
-* [Elements](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Elements)
+* [Menus](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Menus)
 	* [Action](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Action)
 	* [Dimensions](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Dimensions)
 	* [Widget States](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Widget-States)
