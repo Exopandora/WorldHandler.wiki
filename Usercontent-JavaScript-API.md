@@ -13,7 +13,7 @@ void addChatMessage(Object object)                               | prints the ob
 
 Example:
 ```
-var ActionHelper = Java.type('exopandora.worldhandler.helper.ActionHelper');
+var ActionHelper = Java.type('exopandora.worldhandler.util.ActionHelper');
 ActionHelper.displayGui();
 ```
 
