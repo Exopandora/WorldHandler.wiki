@@ -28,14 +28,14 @@ An example GUI can be found [here](https://github.com/Exopandora/WorldHandler/tr
 			"active_content": "" #The id of the active content (See reference/content-ids)
 			"back_content": "" #The id of the back content (Optional) (See reference/content-ids)
 		},
-		"buttons": [
-			#See buttons
+		"widgets": [
+			#See widgets
 		],
 		"menus": [
 			#See menus
 		],
-		"texts": [
-			#See texts
+		"labels": [
+			#See labels
 		]
 	}
 }

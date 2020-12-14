@@ -2,8 +2,8 @@
 {
 	"text": "", #Optional
 	"type": "", #See table below for available types
-	"dimensions": {
-		#See dimensions
+	"layout": {
+		#See layout
 	},
 	"action": {
 		#See action

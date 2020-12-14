@@ -24,4 +24,3 @@ potions               |              | reload
 butcher               |              |
 butcher_settings      |              |
 settings              |              |
-

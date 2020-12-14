@@ -1,7 +1,7 @@
 ```
 "type": "", #See table below for available types
-"dimensions": {
-	#See dimensions
+"layout": {
+	#See layout
 },
 "attributes": {
 	"id": "",
