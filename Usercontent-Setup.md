@@ -14,10 +14,8 @@ An example GUI can be found [here](https://github.com/Exopandora/WorldHandler/tr
 
 ```
 {
-	"model": {
-		"commands": [
-			#See commands
-		]
+	"commands": {
+		#See commands
 	},
 	"gui": {
 		"title": "", #The title of the gui

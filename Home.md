@@ -3,7 +3,7 @@ This wiki will show you how to create cutom usercontent for the World Handler.
 
 # Usercontent Reference #
 
-API version 1.1
+API version 2.0
 
 * [Index](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Index)
 * [Guidelines](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Guidelines)

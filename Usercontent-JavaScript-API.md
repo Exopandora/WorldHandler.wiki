@@ -3,11 +3,12 @@ The JavaScript interpreter comes with an instance of `UsercontentAPI` available 
 Example: `api.addChatMessage("Hello World")`
 
 Function                                                         | Description
----------------------------------------------------------------- | -------------------------------------------------------------------
-String getValue(String id)                                       | returns the value stored by a button or menu with id `id`
-String getCommandArgument(int command, int index)                | returns the argument at index `index` of command `command`
-void setCommandArgument(int command, int index, String object)   | sets the argument at index `index` of command `command` to `object`
-void addChatMessage(Object object)                               | prints the object to the ingame chat
+---------------------------------------------------------------- | ----------------------------------------------------------------------------
+String getValue(String id)                                       | Returns the value stored by a button or menu with id `id`. Otherwise `null`.
+String setValue(String id, String value)                         | Sets the value with id `id` to `value`
+String getArgument(String command, String index)                 | Returns value of argument `argument` of command `command`. Otherwise `null`.
+void setArgument(String command, String argument, String value)  | Sets the value of argument `argument` of command `command` to value `value`
+void addChatMessage(Object object)                               | Prints the object to the ingame chat
 
 # ActionHelper #
 
@@ -25,6 +26,7 @@ void timeDawn()           | Sets the time to dawn
 void timeNoon()           | Sets the time to noon
 void timeSunset()         | Sets the time to sunset
 void timeMidnight()       | Sets the time to midnight
+void setDayTime(int time) | Sets the time to `time`
 void weatherClear()       | Sets the weather to clear
 void weatherRain()        | Sets the weather to rain
 void weatherThunder()     | Sets the weather to thunder
