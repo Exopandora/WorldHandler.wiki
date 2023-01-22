@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/Exopandora/WorldHandler/wiki)
+* [Welcome](https://github.com/Exopandora/WorldHandler/wiki)
 
 **Usercontent**
 
