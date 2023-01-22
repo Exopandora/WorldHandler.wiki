@@ -4,7 +4,7 @@
 
 **Usercontent**
 
-* [Index](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Index)
+* [Glossary](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Glossary)
 * [Guidelines](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Guidelines)
 * [Setup](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Setup)
 * [Commands](https://github.com/Exopandora/WorldHandler/wiki/Usercontent-Commands)
